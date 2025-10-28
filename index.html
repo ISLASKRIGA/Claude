@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Señora Tanaka - Restaurante japonés con un toque latino. Fusión única de sabores orientales y latinoamericanos.">
+    <title>Señora Tanaka - Restaurante</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#home">SEÑORA TANAKA</a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Inicio</a></li>
+                <li><a href="#about" class="nav-link">Nosotros</a></li>
+                <li><a href="#menu" class="nav-link">Menú</a></li>
+                <li><a href="#gallery" class="nav-link">Galería</a></li>
+                <li><a href="#locations" class="nav-link">Ubicaciones</a></li>
+                <li><a href="#contact" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">SEÑORA TANAKA</h1>
+            <p class="hero-subtitle">Fusión Japonesa · Latino</p>
+            <p class="hero-description">Una experiencia culinaria única donde Oriente se encuentra con América Latina</p>
+            <a href="#menu" class="cta-button">Ver Menú</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-label">Nuestra Historia</span>
+                    <h2 class="section-title">Un tributo a la pasión por cocinar</h2>
+                    <p class="section-description">
+                        Señora Tanaka nace como un tributo y respuesta a Señor Tanaka, heredando la pasión por la cocina
+                        y el Rock con un giro más carnívoro. Combinamos la precisión de la cocina japonesa con
+                        la intensidad de los sabores latinoamericanos.
+                    </p>
+                    <p class="section-description">
+                        Cada platillo es una obra de arte que fusiona técnicas milenarias con ingredientes contemporáneos,
+                        creando una experiencia gastronómica inolvidable en un ambiente moderno con música rock y
+                        una atmósfera única.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">🎵</div>
+                            <h3>Ambiente Rock</h3>
+                            <p>Música en vivo y vibes únicos</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🍱</div>
+                            <h3>Fusión Única</h3>
+                            <p>Japón meets Latinoamérica</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🔥</div>
+                            <h3>Sabores Intensos</h3>
+                            <p>Experiencia carnívora premium</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span>Imagen del Restaurante</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <span class="section-label">Nuestro Menú</span>
+            <h2 class="section-title">Platillos Destacados</h2>
+            <div class="menu-categories">
+                <button class="menu-category active" data-category="all">Todos</button>
+                <button class="menu-category" data-category="entradas">Entradas</button>
+                <button class="menu-category" data-category="principales">Principales</button>
+                <button class="menu-category" data-category="postres">Postres</button>
+                <button class="menu-category" data-category="bebidas">Bebidas</button>
+            </div>
+            <div class="menu-grid">
+                <!-- Entradas -->
+                <div class="menu-item" data-category="entradas">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">🍤</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Tempura Rock</h3>
+                        <p>Camarones y vegetales en tempura crujiente con salsa de tamarindo picante</p>
+                        <span class="menu-price">$285</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="entradas">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">🥟</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Gyozas Latinas</h3>
+                        <p>Dumplings rellenos de cochinita pibil con salsa de soya de chipotle</p>
+                        <span class="menu-price">$245</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="entradas">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">🦪</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Ostiones Tanaka</h3>
+                        <p>Ostiones frescos con ponzu de cilantro y aceite de jalapeño</p>
+                        <span class="menu-price">$320</span>
+                    </div>
+                </div>
+
+                <!-- Principales -->
+                <div class="menu-item" data-category="principales">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">🥩</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Wagyu Tacos</h3>
+                        <p>Wagyu A5 sellado, en tortilla de arroz con guacamole de wasabi</p>
+                        <span class="menu-price">$580</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="principales">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">🍜</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Ramen Carnívoro</h3>
+                        <p>Caldo de huesos de res, chashu de costilla, huevo marinado y chiles toreados</p>
+                        <span class="menu-price">$385</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="principales">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">🍣</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Omakase Señora Tanaka</h3>
+                        <p>Selección del chef de 12 piezas de sushi y sashimi premium</p>
+                        <span class="menu-price">$950</span>
+                    </div>
+                </div>
+
+                <!-- Postres -->
+                <div class="menu-item" data-category="postres">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">🍮</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Flan de Matcha</h3>
+                        <p>Flan japonés con té verde matcha y dulce de leche</p>
+                        <span class="menu-price">$165</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="postres">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">🍰</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Cheesecake de Yuzu</h3>
+                        <p>Cheesecake japonés con mermelada de yuzu y galleta de arroz</p>
+                        <span class="menu-price">$185</span>
+                    </div>
+                </div>
+
+                <!-- Bebidas -->
+                <div class="menu-item" data-category="bebidas">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">🍶</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Sake Selection</h3>
+                        <p>Selección premium de sakes japoneses calientes y fríos</p>
+                        <span class="menu-price">$250-$850</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="bebidas">
+                    <div class="menu-item-image">
+                        <div class="image-placeholder">🍹</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Cócteles de Autor</h3>
+                        <p>Mixología única con ingredientes japoneses y tropicales</p>
+                        <span class="menu-price">$185-$320</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <span class="section-label">Galería</span>
+            <h2 class="section-title">Momentos Tanaka</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <div class="image-placeholder">Ambiente Interior</div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder">Platillo 1</div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder">Platillo 2</div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder">Bar</div>
+                </div>
+                <div class="gallery-item large">
+                    <div class="image-placeholder">Terraza</div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder">Platillo 3</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section id="locations" class="locations">
+        <div class="container">
+            <span class="section-label">Visítanos</span>
+            <h2 class="section-title">Nuestras Ubicaciones</h2>
+            <div class="locations-grid">
+                <div class="location-card">
+                    <div class="location-icon">📍</div>
+                    <h3>Monterrey</h3>
+                    <p class="location-address">Valle del Campestre<br>San Pedro Garza García, N.L.</p>
+                    <p class="location-hours">Lun - Jue: 1:00 PM - 11:00 PM<br>Vie - Sáb: 1:00 PM - 1:00 AM<br>Dom: 1:00 PM - 10:00 PM</p>
+                    <a href="tel:+528181234567" class="location-phone">+52 (81) 8123-4567</a>
+                </div>
+                <div class="location-card">
+                    <div class="location-icon">📍</div>
+                    <h3>Ciudad de México</h3>
+                    <p class="location-address">Polanco V Secc<br>Miguel Hidalgo, CDMX</p>
+                    <p class="location-hours">Lun - Jue: 1:00 PM - 11:00 PM<br>Vie - Sáb: 1:00 PM - 1:00 AM<br>Dom: 1:00 PM - 10:00 PM</p>
+                    <a href="tel:+525555123456" class="location-phone">+52 (55) 5512-3456</a>
+                </div>
+                <div class="location-card">
+                    <div class="location-icon">📍</div>
+                    <h3>Guadalajara</h3>
+                    <p class="location-address">Puerta de Hierro<br>Zapopan, Jalisco</p>
+                    <p class="location-hours">Lun - Jue: 1:00 PM - 11:00 PM<br>Vie - Sáb: 1:00 PM - 1:00 AM<br>Dom: 1:00 PM - 10:00 PM</p>
+                    <a href="tel:+523331234567" class="location-phone">+52 (33) 3123-4567</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-label">Contacto</span>
+                    <h2 class="section-title">Reservaciones</h2>
+                    <p class="section-description">
+                        Reserva tu mesa y vive la experiencia Señora Tanaka.
+                        Atendemos eventos especiales y grupos grandes.
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-method-icon">📧</div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:reservas@sratanaka.com">reservas@sratanaka.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-method-icon">📱</div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/528181234567">+52 81 8123 4567</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-method-icon">🌐</div>
+                            <div>
+                                <h4>Redes Sociales</h4>
+                                <div class="social-links">
+                                    <a href="#" target="_blank">Instagram</a>
+                                    <a href="#" target="_blank">Facebook</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Nombre completo</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" required>
+                            <label for="phone">Teléfono</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="number" id="guests" name="guests" required min="1">
+                            <label for="guests">Número de personas</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="datetime-local" id="datetime" name="datetime" required>
+                            <label for="datetime">Fecha y hora</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4"></textarea>
+                            <label for="message">Mensaje adicional (opcional)</label>
+                        </div>
+                        <button type="submit" class="submit-button">Enviar Reservación</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SEÑORA TANAKA</h3>
+                    <p>Fusión Japonesa · Latino</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="TikTok">TT</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#locations">Ubicaciones</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Horarios</h4>
+                    <p>Lun - Jue: 1:00 PM - 11:00 PM</p>
+                    <p>Vie - Sáb: 1:00 PM - 1:00 AM</p>
+                    <p>Dom: 1:00 PM - 10:00 PM</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Recibe nuestras promociones y eventos</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Tu email" required>
+                        <button type="submit">→</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Señora Tanaka. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
