@@ -1,10 +1,10 @@
-# Señora Tanaka - Restaurante Website
+# Dragon Dorado - Restaurante Website
 
-Sitio web moderno y elegante para Señora Tanaka, un restaurante de fusión japonesa-latinoamericana.
+Sitio web moderno y elegante para Dragon Dorado, un restaurante de auténtica comida china tradicional.
 
 ## Descripción
 
-Este sitio web está inspirado en el diseño de [Sra. Tanaka](https://sratanaka.com/), presentando una experiencia visual elegante y moderna que refleja la esencia del restaurante: fusión de cocina japonesa con sabores latinoamericanos en un ambiente con música rock.
+Este sitio web presenta una experiencia visual elegante y moderna que refleja la esencia del restaurante: tradición milenaria de la cocina china con recetas auténticas y sabores inolvidables.
 
 ## Características
 
@@ -81,12 +81,12 @@ Los colores principales están definidos como variables CSS en `css/styles.css`:
 
 ```css
 :root {
-    --primary-color: #1a1a1a;      /* Negro principal */
-    --secondary-color: #b8926f;    /* Dorado oscuro */
-    --accent-color: #d4af37;       /* Dorado brillante */
+    --primary-color: #8B0000;      /* Rojo imperial oscuro */
+    --secondary-color: #C8102E;    /* Rojo chino brillante */
+    --accent-color: #FFD700;       /* Dorado tradicional */
     --text-primary: #ffffff;        /* Texto claro */
     --text-secondary: #cccccc;      /* Texto secundario */
-    --background-light: #f8f8f8;    /* Fondo claro */
+    --background-light: #FFF8E7;    /* Fondo crema */
 }
 ```
 
@@ -183,9 +183,9 @@ contactForm.addEventListener('submit', async (e) => {
 
 Para consultas sobre este proyecto, contacta a través de:
 
-- Email: reservas@sratanaka.com
-- Instagram: @sratanaka
-- Facebook: Señora Tanaka
+- Email: reservas@dragondorado.com
+- Instagram: @dragondorado
+- Facebook: Dragon Dorado
 
 ## Licencia
 
@@ -193,8 +193,8 @@ Este proyecto es un ejemplo de sitio web para restaurante creado con fines educa
 
 ## Créditos
 
-Diseño inspirado en el sitio web original de [Sra. Tanaka](https://sratanaka.com/)
+Sitio web desarrollado para Dragon Dorado - Auténtica cocina china
 
 ---
 
-Desarrollado con ❤️ para Señora Tanaka
+Desarrollado con 🐉 para Dragon Dorado - Tradición Milenaria

@@ -351,6 +351,6 @@ if ('loading' in HTMLImageElement.prototype) {
 // CONSOLE MESSAGE
 // ==========================================
 
-console.log('%c🍱 Señora Tanaka Website', 'font-size: 20px; color: #d4af37; font-weight: bold;');
-console.log('%cFusión Japonesa · Latino', 'font-size: 14px; color: #b8926f;');
-console.log('%cWebsite desarrollado con pasión por la cocina', 'font-size: 12px; color: #666;');
+console.log('%c🐉 Dragon Dorado Website', 'font-size: 20px; color: #FFD700; font-weight: bold;');
+console.log('%cAuténtica Cocina China', 'font-size: 14px; color: #C8102E;');
+console.log('%cWebsite desarrollado con pasión por la tradición milenaria', 'font-size: 12px; color: #666;');
