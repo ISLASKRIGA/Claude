@@ -1,21 +1,23 @@
-# Señora Tanaka - Restaurante Website
+# Squarespace Clone
 
-Sitio web moderno y elegante para Señora Tanaka, un restaurante de fusión japonesa-latinoamericana.
+Un clon completo del sitio web de Squarespace (https://es.squarespace.com/) creado con HTML, CSS y JavaScript vanilla.
 
 ## Descripción
 
-Este sitio web está inspirado en el diseño de [Sra. Tanaka](https://sratanaka.com/), presentando una experiencia visual elegante y moderna que refleja la esencia del restaurante: fusión de cocina japonesa con sabores latinoamericanos en un ambiente con música rock.
+Este proyecto es una réplica fiel del sitio web de Squarespace en español, implementando su diseño moderno, limpio y profesional. El sitio incluye todas las secciones principales y funcionalidades de navegación del original.
 
 ## Características
 
-- **Diseño Responsivo**: Optimizado para dispositivos móviles, tablets y desktop
-- **Navegación Suave**: Scroll suave entre secciones con indicador visual activo
-- **Menú Interactivo**: Sistema de filtrado por categorías (Entradas, Principales, Postres, Bebidas)
-- **Formulario de Reservaciones**: Sistema completo para reservar mesa
-- **Galería de Imágenes**: Grid dinámico con efectos hover
-- **Múltiples Ubicaciones**: Información de las tres sedes (Monterrey, CDMX, Guadalajara)
-- **Animaciones Elegantes**: Efectos de scroll y transiciones suaves
-- **Newsletter**: Formulario de suscripción en el footer
+- **Diseño Idéntico**: Replica fielmente el diseño visual de Squarespace
+- **Totalmente Responsivo**: Optimizado para móviles, tablets y desktop
+- **Navegación Moderna**: Menú con dropdowns y navegación móvil
+- **Hero Section Dinámico**: Sección principal con tarjetas animadas
+- **Sistema de Plantillas**: Grid de plantillas con filtros interactivos
+- **Animaciones Suaves**: Efectos de scroll y transiciones elegantes
+- **Footer Completo**: Con todas las secciones y enlaces del original
+- **Formularios Funcionales**: Para captura de emails y suscripciones
+- **Estadísticas Animadas**: Contadores con animación
+- **Back to Top**: Botón flotante para volver arriba
 
 ## Estructura del Proyecto
 
@@ -23,7 +25,7 @@ Este sitio web está inspirado en el diseño de [Sra. Tanaka](https://sratanaka.
 .
 ├── index.html          # Página principal
 ├── css/
-│   └── styles.css      # Estilos CSS
+│   └── styles.css      # Estilos CSS modernos
 ├── js/
 │   └── script.js       # JavaScript para interactividad
 ├── images/             # Directorio para imágenes
@@ -33,20 +35,29 @@ Este sitio web está inspirado en el diseño de [Sra. Tanaka](https://sratanaka.
 
 ## Secciones del Sitio
 
-1. **Hero Section**: Presentación principal con llamado a la acción
-2. **Nosotros**: Historia del restaurante y características principales
-3. **Menú**: Platillos destacados con sistema de filtrado
-4. **Galería**: Imágenes del restaurante y platillos
-5. **Ubicaciones**: Información de las tres sedes con horarios
-6. **Contacto**: Formulario de reservaciones y métodos de contacto
-7. **Footer**: Enlaces rápidos, horarios, redes sociales y newsletter
+1. **Navigation**: Barra de navegación fija con dropdowns
+2. **Hero**: Sección principal con formulario y tarjetas animadas
+3. **Features**: Características principales de Squarespace
+4. **Showcase**: Ejemplos de casos de uso
+5. **Templates**: Grid de plantillas con sistema de filtros
+6. **Stats**: Estadísticas con animaciones de contadores
+7. **CTA**: Llamado a la acción final
+8. **Footer**: Footer completo con múltiples columnas
 
 ## Tecnologías Utilizadas
 
-- HTML5
-- CSS3 (con CSS Variables y Grid/Flexbox)
-- JavaScript Vanilla (ES6+)
-- Google Fonts (Playfair Display & Roboto)
+- **HTML5**: Estructura semántica y accesible
+- **CSS3**:
+  - Variables CSS para tema consistente
+  - Flexbox y CSS Grid para layouts
+  - Animaciones y transiciones suaves
+  - Diseño mobile-first responsive
+- **JavaScript ES6+**:
+  - Vanilla JavaScript sin dependencias
+  - Intersection Observer para animaciones de scroll
+  - Event delegation para mejor rendimiento
+  - Debounce para optimización
+- **Google Fonts**: Inter (tipografía moderna)
 
 ## Instalación y Uso
 
@@ -56,7 +67,7 @@ git clone https://github.com/ISLASKRIGA/Claude.git
 cd Claude
 ```
 
-2. Abre el archivo `index.html` en tu navegador web preferido
+2. Abre el archivo `index.html` en tu navegador web
 
 O usa un servidor local:
 
@@ -77,124 +88,223 @@ php -S localhost:8000
 
 ### Colores
 
-Los colores principales están definidos como variables CSS en `css/styles.css`:
+Los colores están definidos como variables CSS en `css/styles.css`:
 
 ```css
 :root {
-    --primary-color: #1a1a1a;      /* Negro principal */
-    --secondary-color: #b8926f;    /* Dorado oscuro */
-    --accent-color: #d4af37;       /* Dorado brillante */
-    --text-primary: #ffffff;        /* Texto claro */
-    --text-secondary: #cccccc;      /* Texto secundario */
-    --background-light: #f8f8f8;    /* Fondo claro */
+    --primary-black: #0a0a0a;
+    --secondary-black: #1a1a1a;
+    --gray-medium: #666666;
+    --gray-light: #e5e5e5;
+    --white: #ffffff;
+    --accent-color: #2d5bff;
 }
 ```
 
-### Agregar Imágenes
+### Agregar Imágenes Reales
 
 1. Agrega tus imágenes al directorio `images/`
-2. Reemplaza los `.image-placeholder` en el HTML con tags `<img>`:
+2. Reemplaza los `.preview-placeholder` y `.showcase-placeholder` con imágenes reales:
 
 ```html
 <!-- Antes -->
-<div class="image-placeholder">Imagen del Restaurante</div>
+<div class="preview-placeholder">TEMPLATE 1</div>
 
 <!-- Después -->
-<img src="images/restaurante.jpg" alt="Interior del restaurante">
+<img src="images/template-1.jpg" alt="Plantilla Blueprint">
 ```
 
-### Modificar el Menú
+### Modificar Contenido
 
-Edita las secciones de menú en `index.html`:
+El contenido está en `index.html`. Todas las secciones están claramente comentadas:
 
 ```html
-<div class="menu-item" data-category="principales">
-    <div class="menu-item-image">
-        <img src="images/platillo.jpg" alt="Nombre del platillo">
-    </div>
-    <div class="menu-item-content">
-        <h3>Nombre del Platillo</h3>
-        <p>Descripción del platillo</p>
-        <span class="menu-price">$000</span>
-    </div>
-</div>
+<!-- Features Section -->
+<section class="features">
+    <!-- Editar contenido aquí -->
+</section>
 ```
 
-### Configurar Formularios
+### Conectar Formularios
 
-Para que los formularios funcionen, conecta el JavaScript con tu backend:
-
-En `js/script.js`, modifica la función de submit del formulario de contacto:
+Para conectar los formularios con un backend, modifica `js/script.js`:
 
 ```javascript
-contactForm.addEventListener('submit', async (e) => {
+heroForm.addEventListener('submit', async (e) => {
     e.preventDefault();
+    const email = heroForm.querySelector('input[type="email"]').value;
 
-    const formData = new FormData(contactForm);
-
-    // Envía a tu endpoint
-    await fetch('/api/reservations', {
+    // Envía a tu API
+    await fetch('/api/subscribe', {
         method: 'POST',
-        body: formData
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email })
     });
 });
 ```
 
 ## Características JavaScript
 
+### Interactividad
 - **Navegación móvil**: Menú hamburguesa responsivo
-- **Scroll detection**: Navbar cambia al hacer scroll
-- **Active link**: Resalta la sección actual en la navegación
-- **Menu filtering**: Filtra platillos por categoría
-- **Form validation**: Validación básica de formularios
+- **Dropdowns**: Menús desplegables en hover
+- **Scroll effects**: Sombra en navbar al hacer scroll
+- **Template filters**: Sistema de filtrado de plantillas
+- **Form handling**: Validación y envío de formularios
+
+### Animaciones
 - **Scroll animations**: Elementos aparecen al hacer scroll
-- **Back to top button**: Botón para volver arriba
-- **Lazy loading**: Optimización de carga de imágenes
+- **Hero cards**: Animación escalonada al cargar
+- **Parallax effect**: Efecto parallax en hero
+- **Counter animation**: Contadores animados en estadísticas
+- **Back to top**: Botón animado para volver arriba
+
+### Optimizaciones
+- **Debounce**: Para eventos de scroll
+- **Intersection Observer**: Para animaciones eficientes
+- **Event delegation**: Mejor rendimiento de eventos
+- **Request Animation Frame**: Animaciones suaves
 
 ## Navegadores Soportados
 
-- Chrome (últimas 2 versiones)
+- Chrome/Edge (últimas 2 versiones)
 - Firefox (últimas 2 versiones)
 - Safari (últimas 2 versiones)
-- Edge (últimas 2 versiones)
 - Opera (últimas 2 versiones)
 
-## Optimizaciones
+## Responsive Breakpoints
+
+- **Mobile**: < 640px
+- **Tablet**: 640px - 968px
+- **Desktop**: 968px - 1200px
+- **Large Desktop**: > 1200px
+
+## Optimizaciones de Rendimiento
 
 - CSS optimizado con variables reutilizables
-- JavaScript modular y comentado
-- Animaciones con GPU acceleration
-- Lazy loading para imágenes
-- Mobile-first responsive design
-- SEO-friendly con meta tags apropiados
+- JavaScript modular y bien comentado
+- Animaciones con GPU acceleration (transform y opacity)
+- Debounce en scroll handlers
+- Intersection Observer para lazy animations
+- Mobile-first approach
+
+## Accesibilidad
+
+- Navegación por teclado soportada
+- Skip to main content link
+- ARIA labels en iconos
+- Contraste de colores WCAG AA
+- Focus visible en elementos interactivos
+- Responsive y usable en todos los dispositivos
+
+## Características Técnicas
+
+### HTML
+- Estructura semántica
+- Meta tags para SEO
+- Open Graph tags preparados
+- Accesibilidad integrada
+
+### CSS
+- BEM-like naming convention
+- Mobile-first approach
+- CSS Variables para temas
+- Flexbox y Grid para layouts
+- Animaciones performantes
+
+### JavaScript
+- ES6+ features
+- Modular y mantenible
+- Sin dependencias externas
+- Bien comentado y documentado
+- Performance optimizado
 
 ## Próximas Mejoras
 
-- [ ] Integración con backend para reservaciones reales
-- [ ] Sistema de galería lightbox completo
-- [ ] Integración con redes sociales (Instagram feed)
-- [ ] Sistema de reseñas/testimonios
-- [ ] Mapa interactivo de ubicaciones
-- [ ] Versión en inglés (i18n)
-- [ ] Blog o sección de noticias
-- [ ] Sistema de pedidos en línea
+- [ ] Integración con CMS
+- [ ] Sistema de búsqueda
+- [ ] Modo oscuro
+- [ ] Más animaciones interactivas
+- [ ] Versión multiidioma
+- [ ] PWA capabilities
+- [ ] Tests automatizados
+- [ ] CI/CD pipeline
 
-## Contacto
+## Desarrollo
 
-Para consultas sobre este proyecto, contacta a través de:
+### Estructura de Archivos
 
-- Email: reservas@sratanaka.com
-- Instagram: @sratanaka
-- Facebook: Señora Tanaka
+```
+css/
+  styles.css          # Todos los estilos
+js/
+  script.js          # Toda la interactividad
+index.html           # Estructura HTML
+```
 
-## Licencia
+### Convenciones de Código
 
-Este proyecto es un ejemplo de sitio web para restaurante creado con fines educativos y de demostración.
+- **CSS**: BEM-like naming
+- **JavaScript**: camelCase para variables
+- **HTML**: Semantic tags
+- **Comentarios**: En español, descriptivos
+
+## Deployment
+
+### GitHub Pages
+
+1. Ve a Settings > Pages
+2. Selecciona la rama main
+3. El sitio estará disponible en: `https://ISLASKRIGA.github.io/Claude/`
+
+### Netlify
+
+1. Conecta el repositorio
+2. Build command: (ninguno)
+3. Publish directory: `/`
+4. Deploy
+
+### Vercel
+
+```bash
+vercel --prod
+```
 
 ## Créditos
 
-Diseño inspirado en el sitio web original de [Sra. Tanaka](https://sratanaka.com/)
+Diseño original: [Squarespace](https://es.squarespace.com/)
+
+Este proyecto es una réplica educativa creada con fines de aprendizaje y demostración de habilidades de desarrollo front-end.
+
+## Licencia
+
+Este proyecto es de código abierto y está disponible bajo la licencia MIT para fines educativos.
 
 ---
 
-Desarrollado con ❤️ para Señora Tanaka
+**Nota**: Este es un proyecto educativo y no está afiliado con Squarespace, Inc.
+
+Desarrollado con código limpio y moderno por ISLASKRIGA
+
+## Screenshots
+
+### Desktop
+![Hero Section](screenshots/desktop-hero.png)
+![Templates Section](screenshots/desktop-templates.png)
+
+### Mobile
+![Mobile Navigation](screenshots/mobile-nav.png)
+![Mobile Hero](screenshots/mobile-hero.png)
+
+## Contacto
+
+Para preguntas o sugerencias sobre este proyecto:
+
+- GitHub: [@ISLASKRIGA](https://github.com/ISLASKRIGA)
+- Issues: [GitHub Issues](https://github.com/ISLASKRIGA/Claude/issues)
+
+---
+
+**¡Contribuciones son bienvenidas!**
+
+Si encuentras algún bug o quieres agregar mejoras, siéntete libre de crear un Pull Request.
